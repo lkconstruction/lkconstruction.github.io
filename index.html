@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>L K Construction · Industrial Maintenance & Cleaning, Bhilai</title>
+<meta name="description" content="L K Construction, Bhilai: mechanical maintenance, operational assistance, technological cleaning and industrial housekeeping for Bhilai Steel Plant (SAIL) since 2018. Udyam MSE, GeM registered.">
+<link rel="icon" href="assets/logo-mark-only.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700;800&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+<script src="assets/data.js"></script>
+<style>
+  :root { --navy:#14213d; --navy2:#1c2d52; --amber:#e8a01e; --amber-soft:#fdf3e1; --ink:#1b2333; --muted:#5b6474; --line:#e3e6ec; --bg:#f6f7f9; }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; font-family: Lato, "Liberation Sans", Arial, sans-serif; color: var(--ink); line-height: 1.6; font-size: 17px; }
+  h1, h2, h3, .num, .eyebrow, nav, .btn { font-family: Montserrat, Lato, sans-serif; }
+  a { color: inherit; }
+  .wrap { max-width: 1160px; margin: 0 auto; padding: 0 24px; }
+  section { padding: 96px 0; }
+  .eyebrow { font-size: 13px; font-weight: 700; letter-spacing: .18em; text-transform: uppercase; color: var(--amber); margin: 0 0 12px; }
+  h2 { font-size: clamp(28px, 3.4vw, 40px); line-height: 1.15; color: var(--navy); margin: 0 0 20px; font-weight: 800; }
+  h3 { color: var(--navy); margin: 0 0 6px; font-size: 19px; }
+  .lead { font-size: 19px; color: var(--muted); max-width: 720px; }
+
+  /* nav */
+  header { position: sticky; top: 0; z-index: 20; background: rgba(255,255,255,.96); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
+  header .wrap { display: flex; align-items: center; justify-content: space-between; height: 72px; }
+  header img { height: 40px; display: block; }
+  nav a { text-decoration: none; font-size: 14px; font-weight: 700; color: var(--navy); margin-left: 26px; }
+  nav a:hover { color: var(--amber); }
+  nav a.cta { background: var(--amber); color: var(--navy); padding: 10px 18px; border-radius: 8px; }
+  @media (max-width: 860px) { nav a:not(.cta) { display: none; } }
+
+  /* hero */
+  .hero { background: var(--navy); color: #fff; padding: 110px 0 0; position: relative; overflow: hidden; }
+  .hero h1 { font-size: clamp(38px, 5.4vw, 66px); line-height: 1.04; margin: 0 0 24px; font-weight: 800; letter-spacing: -.015em; max-width: 820px; }
+  .hero h1 em { font-style: normal; color: var(--amber); }
+  .hero p.sub { font-size: 20px; color: #c9d1e0; max-width: 640px; margin: 0 0 36px; }
+  .btn { display: inline-block; text-decoration: none; font-weight: 700; font-size: 15px; padding: 15px 26px; border-radius: 10px; margin: 0 12px 12px 0; }
+  .btn.p { background: var(--amber); color: var(--navy); }
+  .btn.s { border: 2px solid #3a4c74; color: #fff; }
+  .btn:hover { transform: translateY(-1px); }
+  .hero .ill { position: absolute; right: 60px; top: 120px; width: 480px; opacity: .16; filter: brightness(3); pointer-events: none; }
+  @media (max-width: 960px) { .hero .ill { display: none; } }
+  .client { margin-top: 54px; font-size: 20px; color: #9fabc4; }
+  .client b { color: #fff; font-family: inherit; font-size: 20px; font-weight: 700; }
+  .stats { position: relative; z-index: 1; background: #fff; color: var(--ink); border-radius: 18px 18px 0 0; margin-top: 64px; display: grid; grid-template-columns: repeat(4, 1fr); }
+  .stats > div { padding: 34px 30px; border-right: 1px solid var(--line); }
+  .stats > div:last-child { border-right: 0; }
+  .stats .num { white-space: nowrap; font-size: clamp(26px, 3vw, 40px); font-weight: 800; color: var(--navy); line-height: 1.1; }
+  .stats span { color: var(--muted); font-size: 15px; }
+  @media (max-width: 760px) { .stats { grid-template-columns: 1fr 1fr; } .stats > div:nth-child(2) { border-right: 0; } .stats > div { border-bottom: 1px solid var(--line); } }
+
+  /* about */
+  .about { display: grid; grid-template-columns: 1.1fr 1fr; gap: 64px; align-items: start; }
+  @media (max-width: 860px) { .about { grid-template-columns: 1fr; gap: 32px; } }
+  .vision { border-left: 4px solid var(--amber); padding: 6px 0 6px 22px; font-size: 19px; color: var(--navy); margin-top: 28px; }
+  .facts { background: var(--bg); border-radius: 16px; padding: 10px 28px; }
+  .facts div { display: grid; grid-template-columns: 150px 1fr; gap: 12px; padding: 13px 0; border-bottom: 1px solid var(--line); font-size: 15px; }
+  .facts div:last-child { border-bottom: 0; }
+  .facts span { color: var(--muted); }
+  .facts b { color: var(--navy); }
+
+  /* services */
+  .bg { background: var(--bg); }
+  .svc { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 22px; margin-top: 40px; }
+  .card { background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: 30px; transition: box-shadow .2s, transform .2s; }
+  .card:hover { box-shadow: 0 14px 36px rgba(20,33,61,.09); transform: translateY(-3px); }
+  .card img { width: 58px; height: 58px; margin-bottom: 14px; }
+  .card ul { margin: 8px 0 16px; padding-left: 18px; color: var(--muted); font-size: 15.5px; }
+  .tag { display: inline-block; font-size: 13px; background: var(--amber-soft); color: var(--navy); border-radius: 6px; padding: 4px 10px; font-weight: 700; }
+
+  /* track record */
+  .filters { display: flex; gap: 10px; flex-wrap: wrap; margin: 30px 0 22px; }
+  .filters button { font: 700 14px Montserrat, sans-serif; border: 1.5px solid var(--line); background: #fff; color: var(--navy); padding: 9px 16px; border-radius: 30px; cursor: pointer; }
+  .filters button[aria-pressed="true"] { background: var(--navy); border-color: var(--navy); color: #fff; }
+  .jobs { display: grid; gap: 12px; }
+  button.job { font: inherit; color: inherit; text-align: left; width: 100%; cursor: pointer; position: relative; transition: border-color .15s, box-shadow .15s, transform .15s; }
+  button.job:hover, button.job:focus-visible { border-color: var(--amber); box-shadow: 0 10px 28px rgba(20,33,61,.10); transform: translateY(-2px); outline: none; }
+  .job .hint { position: absolute; right: 18px; bottom: -13px; background: var(--navy); color: #fff; font: 700 12px Montserrat, sans-serif; padding: 5px 12px; border-radius: 20px; opacity: 0; transform: translateY(4px); transition: .15s; pointer-events: none; }
+  button.job:hover .hint, button.job:focus-visible .hint { opacity: 1; transform: none; }
+  .doc-badge { display: inline-block; margin-top: 6px; font: 700 11.5px Montserrat, sans-serif; color: var(--navy); background: var(--amber-soft); border-radius: 5px; padding: 2px 8px; }
+  dialog.det { border: 0; border-radius: 18px; padding: 0; width: min(760px, 94vw); max-height: 90vh; box-shadow: 0 30px 80px rgba(0,0,0,.35); }
+  dialog.det::backdrop { background: rgba(14,24,48,.6); }
+  .det .hd { background: var(--navy); color: #fff; padding: 26px 30px; position: relative; }
+  .det .hd small { color: var(--amber); font: 700 12px Montserrat, sans-serif; letter-spacing: .14em; text-transform: uppercase; }
+  .det .hd h3 { color: #fff; font-size: 24px; margin: 6px 0 4px; }
+  .det .hd p { margin: 0; color: #c9d1e0; font-size: 15px; }
+  .det .x { position: absolute; top: 16px; right: 18px; background: none; border: 0; color: #fff; font-size: 28px; cursor: pointer; line-height: 1; }
+  .det .bd { padding: 24px 30px 30px; overflow: auto; }
+  .det .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px 26px; margin-bottom: 22px; }
+  .det .grid div span { display: block; font-size: 12.5px; color: var(--muted); }
+  .det .grid div b { color: var(--navy); font-size: 15.5px; }
+  .det h4 { font: 700 15px Montserrat, sans-serif; color: var(--navy); margin: 6px 0 10px; }
+  .rt { display: grid; grid-template-columns: 1fr 150px 92px; gap: 7px 12px; align-items: center; font-size: 14px; }
+  .rt .bar { height: 8px; background: var(--line); border-radius: 4px; overflow: hidden; }
+  .rt .bar i { display: block; height: 100%; background: var(--navy); border-radius: 4px; }
+  .rt .w { font-weight: 700; color: var(--navy); font-size: 13px; }
+  .rec { margin: 16px 0 4px; padding: 10px 14px; border-radius: 10px; background: #e3f1e7; color: #1d6b3a; font-weight: 700; font-size: 14.5px; }
+  .det .acts { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 22px; }
+  .det .acts a { text-decoration: none; font: 700 14.5px Montserrat, sans-serif; padding: 13px 20px; border-radius: 10px; }
+  .det .acts .p { background: var(--amber); color: var(--navy); }
+  .det .acts .s { border: 2px solid var(--line); color: var(--navy); }
+  .det .none { color: var(--muted); font-size: 14.5px; background: var(--bg); padding: 12px 14px; border-radius: 10px; }
+  @media (max-width: 640px) { .det .grid { grid-template-columns: 1fr; } .rt { grid-template-columns: 1fr 90px; } .rt .w { display: none; } }
+  .job { display: grid; grid-template-columns: 230px 1fr 190px 150px 110px; gap: 18px; align-items: center; background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 18px 22px; font-size: 15.5px; }
+  .job .dept { font-weight: 700; color: var(--navy); font-family: Montserrat, sans-serif; font-size: 15px; }
+  .job .po { display: block; font-family: Lato, sans-serif; font-weight: 400; color: var(--muted); font-size: 13px; }
+  .job .period { color: var(--muted); font-size: 14.5px; }
+  .job .val { font-weight: 800; color: var(--navy); text-align: right; font-family: Montserrat, sans-serif; }
+  .st { justify-self: end; font: 700 12.5px Montserrat, sans-serif; padding: 4px 12px; border-radius: 20px; }
+  .st.Ongoing { background: #e3f1e7; color: #1d6b3a; }
+  .st.Completed { background: #e6ecf7; color: var(--navy); }
+  .st.Executed { background: #f0f1f4; color: var(--muted); }
+  @media (max-width: 960px) { .job { grid-template-columns: 1fr auto; } .job .work { grid-column: 1 / -1; } .job .period { grid-column: 1; } .job .st { grid-row: 1; grid-column: 2; } .job .val { text-align: left; } }
+  .note { font-size: 13.5px; color: var(--muted); margin-top: 16px; }
+
+  /* growth */
+  .growth { display: grid; grid-template-columns: 1.3fr 1fr; gap: 56px; align-items: center; }
+  @media (max-width: 900px) { .growth { grid-template-columns: 1fr; } }
+  .chart { background: var(--bg); border-radius: 16px; padding: 30px 24px 14px; position: relative; }
+  .chart .bar { cursor: pointer; }
+  .chart .bar:hover { opacity: .82; }
+  .tip { position: absolute; pointer-events: none; background: var(--navy); color: #fff; font-size: 13.5px; padding: 8px 12px; border-radius: 8px; opacity: 0; transition: opacity .12s; white-space: nowrap; }
+  .tip b { font-family: Montserrat, sans-serif; }
+  .why { display: grid; gap: 22px; }
+  .why div { padding-left: 38px; position: relative; color: var(--muted); font-size: 15.5px; }
+  .why div::before { content: ""; position: absolute; left: 0; top: 4px; width: 20px; height: 20px; border-radius: 5px; background: var(--amber); }
+  .why b { display: block; color: var(--navy); font-size: 16.5px; }
+
+  /* contact */
+  .contact { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; }
+  @media (max-width: 860px) { .contact { grid-template-columns: 1fr; } }
+  .cbox { background: var(--bg); border-radius: 16px; padding: 34px; display: grid; gap: 22px; }
+  .cbox span { display: block; font: 700 12px Montserrat, sans-serif; letter-spacing: .16em; text-transform: uppercase; color: var(--amber); }
+  .cbox a, .cbox p { font-size: 19px; color: var(--navy); font-weight: 700; text-decoration: none; margin: 0; }
+  form { display: grid; gap: 14px; }
+  input, textarea { font: inherit; font-size: 16px; padding: 14px 16px; border: 1.5px solid var(--line); border-radius: 10px; width: 100%; }
+  input:focus, textarea:focus { outline: 2px solid var(--amber); border-color: transparent; }
+  button.send { font: 700 15px Montserrat, sans-serif; background: var(--navy); color: #fff; border: 0; padding: 15px; border-radius: 10px; cursor: pointer; }
+  footer { background: #0e1830; color: #9fabc4; padding: 40px 0; font-size: 14px; }
+  footer .wrap { display: flex; justify-content: space-between; align-items: center; gap: 20px; flex-wrap: wrap; }
+  footer img { height: 36px; }
+</style>
+</head>
+<body>
+
+<header><div class="wrap">
+  <a href="#top"><img src="assets/logo-for-light-background.png" alt="LK Construction"></a>
+  <nav><a href="#about">About</a><a href="#services">Services</a><a href="#work">Track record</a><a class="cta" href="#contact">Contact us</a></nav>
+</div></header>
+
+<section class="hero" id="top">
+  <img class="ill" src="assets/cover-steel-plant-illustration.png" alt="">
+  <div class="wrap">
+    <p class="eyebrow">Industrial services · Bhilai, Chhattisgarh</p>
+    <h1>We keep steel plants <em>running, clean and safe.</em></h1>
+    <p class="sub">Mechanical maintenance, operational assistance, technological cleaning and industrial housekeeping.</p>
+    <a class="btn p" href="LK-Construction-Company-Profile.pdf" download>Download company profile (PDF)</a>
+    <a class="btn s" href="#work">See our track record</a>
+    <p class="client">Principal client &nbsp;·&nbsp; <b>Bhilai Steel Plant, Steel Authority of India Ltd.</b></p>
+    <div class="stats" id="stats"></div>
+  </div>
+</section>
+
+<section id="about"><div class="wrap about">
+  <div>
+    <p class="eyebrow">About us</p>
+    <h2>An established partner for any integrated steel plant.</h2>
+    <p>L K Construction is an industrial services proprietorship with over 20 years of experience working with Bhilai Steel Plant. Our crews work in some of the most demanding areas of the steel plant, including blast furnace cast houses, conveyor galleries during the monsoon, mill tunnels, EOT cranes, and water treatment plants.</p>
+    <p>We carry out our work with due consideration for safety, labour law compliance, and quality standards. Our consistent performance has earned us the continued trust of the departments we serve.</p>
+    <div class="vision">Our vision: To leverage our proven expertise at Bhilai Steel Plant to expand into the private industrial sector and become a trusted name in safe, reliable and quality-driven industrial services.</div>
+  </div>
+  <div class="facts" id="facts"></div>
+</div></section>
+
+<section class="bg" id="services"><div class="wrap">
+  <h2>What We Do</h2>
+  <div class="svc">
+    <div class="card"><img src="assets/icon-1-mechanical-maintenance.png" alt=""><h3>Mechanical maintenance</h3>
+      <ul><li>EOT crane maintenance</li><li>Mechanical equipment in raw-material plants</li><li>Mixing-bins area (sinter plant)</li><li>Overhaul and repair assistance</li></ul>
+      <span class="tag">MRD · RMP-2 · Sinter Plant-2 · Wagon Repair Shop</span></div>
+    <div class="card"><img src="assets/icon-2-blast-furnace.png" alt=""><h3>Operational assistance</h3>
+      <ul><li>Cast-house preparation and opening of cast</li><li>Tapping of metal in ladles</li><li>Slag disposal (ladle / SGP)</li><li>Monsoon operations support</li></ul>
+      <span class="tag">Blast Furnaces · OHP</span></div>
+    <div class="card"><img src="assets/icon-3-technological-cleaning.png" alt=""><h3>Technological cleaning</h3>
+      <ul><li>Scale, muck and scrap removal from tunnels and floors</li><li>De-clogging of rapid sand gravity filters</li><li>De-sludging of coagulation tanks</li><li>Dedusting and testing-unit cleaning</li></ul>
+      <span class="tag">Merchant Mill · WTP Maroda · Wagon Repair Shop</span></div>
+    <div class="card"><img src="assets/icon-4-industrial-housekeeping.png" alt=""><h3>Industrial housekeeping</h3>
+      <ul><li>Conveyor-gallery cleaning in raw-material handling</li><li>Office and canteen housekeeping</li><li>Area cleaning in operating zones</li></ul>
+      <span class="tag">RMP-II · Nandini Mines · Blast Furnaces</span></div>
+    <div class="card"><img src="assets/icon-5-electrical-planning.png" alt=""><h3>Mechanical, electrical &amp; planning support</h3>
+      <ul><li>Enabling manpower for maintenance planning</li><li>Mechanical and electrical job support</li></ul>
+      <span class="tag">CAS &amp; CWP</span></div>
+  </div>
+</div></section>
+
+<section id="work"><div class="wrap">
+  <p class="eyebrow">Track record</p>
+  <h2>Work orders from Bhilai Steel Plant</h2>
+  <p class="lead" id="workLead"></p>
+  <div class="filters" role="group" aria-label="Filter by service">
+    <button data-f="all" aria-pressed="true">All work</button>
+    <button data-f="mech" aria-pressed="false">Maintenance &amp; planning</button>
+    <button data-f="ops" aria-pressed="false">Operational assistance</button>
+    <button data-f="clean" aria-pressed="false">Cleaning &amp; housekeeping</button>
+    <button data-f="Ongoing" aria-pressed="false">Running now</button>
+    <button data-f="doc" aria-pressed="false">With documents</button>
+  </div>
+  <div class="jobs" id="jobs"></div>
+  <p class="note">Values are as stated in Contract Award Letters issued by the Contract Cell, Bhilai Steel Plant. Copies are available on request.</p>
+</div></section>
+
+<section class="bg"><div class="wrap growth">
+  <div>
+    <p class="eyebrow">Growth</p>
+    <h2>Repeat business, year after year</h2>
+    <div class="chart" id="chart"><div class="tip" id="tip"></div></div>
+    <p class="note">Contract value awarded per year (₹). Hover over a bar for details.</p>
+  </div>
+  <div class="why">
+    <div><b>Plant-ready crews</b>Experienced in hot-metal areas, tunnels, conveyor galleries and work at height on EOT cranes.</div>
+    <div><b>Multi-year reliability</b>Contracts of up to three years, renewed across departments since 2018.</div>
+    <div><b>Monsoon &amp; emergency work</b>Trusted with special monsoon contracts when continuity matters most.</div>
+    <div><b>Statutory compliance</b>We work under BSP contract-labour conditions: licensing, PF and ESI.</div>
+    <div><b>Local &amp; responsive</b>Based in Bhilai, minutes from the plant, Rajhara and Nandini mines.</div>
+  </div>
+</div></section>
+
+<section id="contact"><div class="wrap contact">
+  <div>
+    <p class="eyebrow">Contact</p>
+    <h2>Let’s talk about your next maintenance contract.</h2>
+    <div class="cbox" id="cbox"></div>
+  </div>
+  <form id="enq">
+    <h3 style="margin-top:58px">Send an enquiry</h3>
+    <input name="name" placeholder="Your name" required>
+    <input name="org" placeholder="Company / department">
+    <input name="phone" placeholder="Phone">
+    <textarea name="msg" rows="5" placeholder="Scope of work, location, timeline" required></textarea>
+    <button class="send" type="submit">Send enquiry by email</button>
+  </form>
+</div></section>
+
+<dialog class="det" id="det" aria-labelledby="detTitle">
+  <div class="hd"><small id="detEyebrow"></small><h3 id="detTitle"></h3><p id="detWork"></p><button class="x" aria-label="Close" onclick="det.close()">×</button></div>
+  <div class="bd" id="detBody"></div>
+</dialog>
+
+<footer><div class="wrap">
+  <img src="assets/logo-for-dark-background.png" alt="LK Construction">
+  <span id="foot"></span>
+</div></footer>
+
+<script>
+const s = LK.stats(), f = LK.firm;
+document.getElementById("stats").innerHTML = [
+  ["20+", "years of experience"],
+  [LK.fmtINR(s.total).replace(" ", ""), `contracts awarded in 7 years`],
+  ["₹89.40 L", "turnover, FY 2025-26"],
+  [s.ongoingCount, "active work orders"],
+].map(([n, l]) => `<div><div class="num">${n}</div><span>${l}</span></div>`).join("");
+
+document.getElementById("facts").innerHTML = [
+  ["Firm", "L K Construction"], ["Constitution", f.structure], ["Proprietor", f.proprietor], ["MSME", "Udyam-registered"],
+  ["GeM", f.gem], ["GSTIN", f.gstin], ["Office", "Shanti Nagar, Supela, Bhilai, Chhattisgarh 490023"],
+].map(([a, b]) => `<div><span>${a}</span><b>${b}</b></div>`).join("");
+
+document.getElementById("workLead").textContent =
+  `${s.count} contracts across ${s.depts} departments and units, worth ${LK.fmtINR(s.total)}, in the last 7 years. The largest single work order is valued at ${LK.fmtINR(s.largest)}.`;
+
+function renderJobs(flt) {
+  const list = LK.contracts.map((c, i) => [c, i]).filter(([c]) => flt === "all" || c.cat === flt || c.status === flt || (flt === "doc" && c.doc));
+  document.getElementById("jobs").innerHTML = list.map(([c, i]) => `<button class="job" data-i="${i}" aria-label="View details: ${c.dept}, PO ${c.po}">
+    <div class="dept">${c.dept}<span class="po">PO ${c.po}</span>${c.doc ? '<span class="doc-badge">📄 Documents</span>' : ""}</div>
+    <div class="work">${c.work}</div>
+    <div class="period">${c.period}</div>
+    <div class="val">${LK.fmtINR(c.value)}</div>
+    <span class="st ${c.status}">${c.status}</span>
+    <span class="hint">View details →</span></button>`).join("");
+  document.querySelectorAll("button.job").forEach(b => b.onclick = () => openDetails(LK.contracts[+b.dataset.i]));
+}
+const det = document.getElementById("det");
+function openDetails(c) {
+  document.getElementById("detEyebrow").textContent = `${c.status} · PO ${c.po}`;
+  document.getElementById("detTitle").textContent = c.dept;
+  document.getElementById("detWork").textContent = c.work;
+  const facts = [
+    ["Client", "Bhilai Steel Plant (SAIL)"], ["Award date", c.awarded],
+    ["Contract period", c.period], ["Award value", LK.fmtFull(c.value)],
+    c.executed ? ["Executed value", LK.fmtFull(c.executed)] : null,
+    c.completedOn ? ["Completed on", c.completedOn] : null,
+  ].filter(Boolean);
+  let h = `<div class="grid">${facts.map(([a, b]) => `<div><span>${a}</span><b>${b}</b></div>`).join("")}</div>`;
+  if (c.rating) {
+    h += `<h4>BSP performance evaluation</h4><div class="rt">` + c.rating.map((r, k) =>
+      `<span>${LK.ratingNames[k]}</span><span class="bar"><i style="width:${r * 20}%"></i></span><span class="w">${LK.ratingWords[r]}</span>`).join("") + `</div>`;
+    if (c.recommended) h += `<div class="rec">✓ Recommended by BSP for similar jobs in future</div>`;
+  }
+  h += c.doc
+    ? `<div class="acts"><a class="p" href="docs/${c.doc}" target="_blank" rel="noopener">View documents (PDF)</a><a class="s" href="docs/${c.doc}" download>Download</a></div>
+       <p class="note">${c.docNote || ("Award letter" + (c.rating ? ", schedule of work and performance evaluation report" : " and schedule of work"))}.</p>`
+    : `<p class="none">Documents for this contract are available on request.</p>`;
+  document.getElementById("detBody").innerHTML = h;
+  det.showModal();
+}
+det.addEventListener("click", e => { if (e.target === det) det.close(); });
+// direct link: index.html#po-4270009134 opens that contract
+const m = location.hash.match(/^#po-(\d+)/);
+if (m) { const c = LK.contracts.find(x => x.po === m[1]); if (c) openDetails(c); }
+renderJobs("all");
+document.querySelectorAll(".filters button").forEach(b => b.onclick = () => {
+  document.querySelectorAll(".filters button").forEach(x => x.setAttribute("aria-pressed", x === b));
+  renderJobs(b.dataset.f);
+});
+
+const chart = document.getElementById("chart"), tip = document.getElementById("tip");
+chart.insertAdjacentHTML("afterbegin", LK.yearChart({ w: 600, h: 260 }));
+chart.querySelectorAll(".bar").forEach(el => {
+  const y = +el.dataset.year, orders = LK.contracts.filter(c => c.year === y);
+  el.querySelector("title").remove();
+  el.addEventListener("mousemove", e => {
+    const r = chart.getBoundingClientRect();
+    tip.innerHTML = `<b>${y} · ${LK.fmtINR(+el.dataset.val)}</b><br>${orders.map(o => o.dept).join("<br>")}`;
+    tip.style.left = Math.min(e.clientX - r.left + 14, r.width - tip.offsetWidth - 8) + "px";
+    tip.style.top = (e.clientY - r.top - tip.offsetHeight - 12) + "px";
+    tip.style.opacity = 1;
+  });
+  el.addEventListener("mouseleave", () => tip.style.opacity = 0);
+});
+
+document.getElementById("cbox").innerHTML = `
+  <div><span>Proprietor</span><p>${f.proprietor}</p></div>
+  <div><span>Phone</span><a href="tel:${f.phone.replace(/\s/g, "")}">${f.phone}</a></div>
+  <div><span>Email</span><a href="mailto:${f.email}">${f.email}</a></div>
+  <div><span>Office</span><p style="font-size:16px;font-weight:400">${f.address}</p></div>`;
+document.getElementById("foot").textContent = `© ${new Date().getFullYear()} ${f.name} · GSTIN ${f.gstin} · Udyam MSE · GeM registered`;
+
+document.getElementById("enq").onsubmit = e => {
+  e.preventDefault();
+  const d = new FormData(e.target);
+  const body = `Name: ${d.get("name")}\nOrganisation: ${d.get("org")}\nPhone: ${d.get("phone")}\n\n${d.get("msg")}`;
+  location.href = `mailto:${f.email}?subject=${encodeURIComponent("Enquiry from website – " + d.get("name"))}&body=${encodeURIComponent(body)}`;
+};
+</script>
+</body>
+</html>
