@@ -11,6 +11,7 @@ window.LK = {
     vendorCode: "1000058749 (Bhilai Steel Plant, SAIL)",
     address: "House No. 714, Street No. 08, Shanti Nagar, Supela, Bhilai, Durg, Chhattisgarh 490023",
     phone: "+91 94079 02194",
+    phone2: "+91 87178 60687",
     email: "lkconstruction4@gmail.com",
   },
   // value in rupees; null = not legible on the copy we have.

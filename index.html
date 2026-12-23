@@ -333,7 +333,7 @@ chart.querySelectorAll(".bar").forEach(el => {
 
 document.getElementById("cbox").innerHTML = `
   <div><span>Proprietor</span><p>${f.proprietor}</p></div>
-  <div><span>Phone</span><a href="tel:${f.phone.replace(/\s/g, "")}">${f.phone}</a></div>
+  <div><span>Phone</span><div class="phones"><a href="tel:${f.phone.replace(/\s/g, "")}">${f.phone}</a><br><a href="tel:${f.phone2.replace(/\s/g, "")}">${f.phone2}</a></div></div>
   <div><span>Email</span><a href="mailto:${f.email}">${f.email}</a></div>
   <div><span>Office</span><p style="font-size:16px;font-weight:400">${f.address}</p></div>`;
 document.getElementById("foot").textContent = `© ${new Date().getFullYear()} ${f.name} · GSTIN ${f.gstin} · Udyam MSE · GeM registered`;
