@@ -2,14 +2,14 @@
 // Every value is taken from the SAIL-BSP Contract Award Letters / Work Completion Report photos in LK/.
 window.LK = {
   firm: {
-    name: "M/s L K Construction",
+    name: "L K Construction",
     proprietor: "Ganesh Singh",
     structure: "Proprietorship",
     msme: "Udyam-registered MSE (Micro – Services)",
     gem: "Registered on GeM",
     gstin: "22CORPS9994C3Z4",
     vendorCode: "1000058749 (Bhilai Steel Plant, SAIL)",
-    address: "House No. 714, Street No. 08, Shanti Nagar, Supela, Bhilai, Durg, Chhattisgarh 490023",
+    address: "Shanti Nagar, Supela, Bhilai, Chhattisgarh 490023",
     phone: "+91 94079 02194",
     phone2: "+91 87178 60687",
     email: "lkconstruction4@gmail.com",

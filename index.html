@@ -300,7 +300,7 @@ function openDetails(c) {
     if (c.recommended) h += `<div class="rec">✓ Recommended by BSP for similar jobs in future</div>`;
   }
   h += c.doc
-    ? `<div class="acts"><a class="p" href="docs/${c.doc}" target="_blank" rel="noopener">View documents (PDF)</a><a class="s" href="docs/${c.doc}" download>Download</a></div>
+    ? `<div class="acts"><a class="p" href="docs/${c.doc}" target="_blank" rel="noopener">View documents (PDF)</a></div>
        <p class="note">${c.docNote || ("Award letter" + (c.rating ? ", schedule of work and performance evaluation report" : " and schedule of work"))}.</p>`
     : `<p class="none">Documents for this contract are available on request.</p>`;
   document.getElementById("detBody").innerHTML = h;
@@ -336,7 +336,7 @@ document.getElementById("cbox").innerHTML = `
   <div><span>Phone</span><div class="phones"><a href="tel:${f.phone.replace(/\s/g, "")}">${f.phone}</a><br><a href="tel:${f.phone2.replace(/\s/g, "")}">${f.phone2}</a></div></div>
   <div><span>Email</span><a href="mailto:${f.email}">${f.email}</a></div>
   <div><span>Office</span><p style="font-size:16px;font-weight:400">${f.address}</p></div>`;
-document.getElementById("foot").textContent = `© ${new Date().getFullYear()} ${f.name} · GSTIN ${f.gstin} · Udyam MSE · GeM registered`;
+document.getElementById("foot").textContent = `© ${new Date().getFullYear()} ${f.name} · GSTIN ${f.gstin} · Udyam-registered · GeM registered`;
 
 document.getElementById("enq").onsubmit = e => {
   e.preventDefault();
